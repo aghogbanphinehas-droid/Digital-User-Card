@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Russo+One&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #222;
+    color: #ffff;
+    font-family: "Bungee", sans-serif;
+}
+
+.user-card {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 450px;
+    height: 550px;
+    background-color: #333;
+    border-radius: 10px;
+}
+
+.user-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-img img{
+    border-radius: 50%;
+    padding: 15px;
+    max-width: 130px;
+    max-height: 130px;
+
+}
+
+h3{
+    color: rgb(239, 216, 10);
+}
+
+.user-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.user-buttons button{
+    width: 250px;
+    height: 30px;
+    border: none;
+    background-color: #ffffff;
+    color: #333;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-family: "Sofia Sans", sans-serif;
+}
+
+.user-buttons button:hover{
+    background-color: rgb(239, 216, 10);
+    color: #333;
+}
+
